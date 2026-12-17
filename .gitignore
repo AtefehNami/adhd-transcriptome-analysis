@@ -1,0 +1,32 @@
+# macOS and temporary files
+.DS_Store
+._*
+__MACOSX/
+__pycache__/
+*.pyc
+*.asv
+*.m~
+.Rhistory
+.RData
+
+# Generated analysis files
+output/
+results/
+figures/
+metadata/
+logs/
+rmats_output/
+rmats_tmp/
+results_summary/
+permutation_results.mat
+
+# Local software environments
+renv/library/
+renv/staging/
+plotting_env/
+.venv/
+
+# Local rMATS configuration
+config/local_paths.env
+config/b1_ADHD.txt
+config/b2_HDFn.txt
